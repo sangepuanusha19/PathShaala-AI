@@ -1,0 +1,6 @@
+{
+  "name": "PathShaala AI",
+  "description": "AI Career Operating System for students in Telangana and Andhra Pradesh, featuring verified education eligibility rules, 8-stage roadmaps, upskilling plans, and parent overview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
