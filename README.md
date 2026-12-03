@@ -1,7 +1,7 @@
 # PathShaala AI
 **AI Career Operating System for Telangana & Andhra Pradesh Students**
 
-**Live Demo:** https://ai.studio
+**Live Demo:**https://pathshaala-ai.ai.studio
 
 ---
 
